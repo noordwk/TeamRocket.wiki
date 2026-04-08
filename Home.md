@@ -1,1 +1,1 @@
-Welcome to the TeamRocket wiki!
+# Welcome to the TeamRocket wiki! :)
