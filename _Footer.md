@@ -8,4 +8,4 @@
 - [Database Design](https://docs.google.com/document/d/1ueUnYoTTtQM3auPIaQzO1bgOK_qj43q398rmLtqVuww/edit?usp=drivesdk)
 - [Module, UI Design, AI Integration](https://docs.google.com/document/d/1pFmZZ-xG4qVikzc-lj9TL-Oah1UDj9Wk/edit?usp=sharing&ouid=113160839044708016091&rtpof=true&sd=true)
 - [API Design](https://docs.google.com/document/d/1KLnqq9O7BHd__3RhIAZOCZD_DfbtYeuwQF1OwC9FabA/edit?usp=sharing)
-- [Individual API Design]
+- [Individual API Design](https://docs.google.com/document/d/1BQQ3OLAt1lrivh1Cb_AxabyEooBwTh2TzQMmdvNCUf4/edit?tab=t.0)
